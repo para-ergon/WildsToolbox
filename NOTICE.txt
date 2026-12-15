@@ -1,11 +1,12 @@
-﻿荒野工具箱 · Wilds Toolbox 1.0.0
+﻿荒野工具箱 · Wilds Toolbox 1.1.0
 Copyright © 2026 Wilds Toolbox contributors
 Modified work, released under the GNU General Public License, version 3.
 This program comes without any warranty. See LICENSE for the full terms.
-软件没有任何担保。软件的完整对应源代码随 Windows 发布包提供。
+软件没有任何担保。软件的完整对应源代码在同版本 GitHub Release 的 Source code 中提供。
+https://github.com/para-ergon/WildsToolbox/releases/tag/v1.1.0
 
 本版改动（2026 年 12 月）
-针对《怪物猎人：荒野》重写中文交互和导出流程。按原项目实现移植存档封装、校验、压缩、平台读写和结构扫描逻辑。加入基于原始字节的差量编辑、Garlic ZIP 保留、版本限制、修改记录、资源提取和测试。非原作者发布版。
+针对《怪物猎人：荒野》重写中文交互和导出流程。按原项目实现移植存档封装、校验、压缩、平台读写和结构扫描逻辑。加入基于原始字节的差量编辑、Garlic ZIP 保留、版本限制、修改记录、资源提取和测试。1.1 加入外观工坊、同行角色造型复制与独立复核页。非原作者发布版。
 
 REE Save Editor / ree-lib
 Copyright remains with kvasszn and the respective contributors. GPL v3.
@@ -15,9 +16,11 @@ https://github.com/kvasszn/ree-save-editor/tree/3de477f22352fcdd2a88751e79484494
 testdata/empty_user_save.bin 是该仓库公开的空白测试样本。上游独立复读用的 WebAssembly 文件不随本包分发。
 
 其他组件
+· MHWS-in-json 用于生成外观条目和核对条件。MIT License. Copyright (c) 2025 Egg Targaryen. 参见 MHWS-in-json-LICENSE.txt。
+  https://github.com/dzxrly/MHWS-in-json/tree/466ace4d8f2f422ee163dd5f14e4f0721bd2cd0c
 · CityHash 的 Go 实现取自 go-faster/city，源代码放在 internal/city 中。
   https://github.com/go-faster/city/tree/558942b0ebab5336bf2c81345d08de71d0d1a656
-  MIT License. Copyright (c) 2018 tenfy. 参见 internal/city/LICENSE 或 City-LICENSE.txt。
+  MIT License. Copyright (c) 2018 tenfy. 参见 internal/city/LICENSE。
 · Go runtime and standard library. Copyright The Go Authors. 参见 Go-LICENSE.txt。
 
 游戏数据

@@ -19,7 +19,7 @@ func TestPlayer(t *testing.T) {
 		t.Fatal(e)
 	}
 	start := time.Now()
-	s := session{bundle: openBundle("PPSA07862_saves_dec.zip", a, 0)}
+	s := session{bundle: openBundle("garlic-test.zip", a, 0)}
 	st := s.state(request{Doc: -1})
 	i, j := st["doc"].(int), st["slot"].(int)
 	t.Logf("open + index %v, %d entries, %d saves, %d empty", time.Since(start), st["entries"], len(s.docs), st["free"])
