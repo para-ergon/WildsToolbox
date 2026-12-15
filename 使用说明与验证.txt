@@ -1,0 +1,133 @@
+荒野工具箱 · Wilds Toolbox   1.1
+《怪物猎人：荒野》简体中文存档编辑器    Windows x64
+外观工坊  /  离线存档复核  /  完整源码见 GitHub 对应版本
+
+一、先把备份留好
+
+从 GitHub Releases 下载主程序到新文件夹。如使用压缩包，请先完整解压。双击 WildsToolbox.exe，选一份 Garlic SaveMgr 导出的 PS5 解密 ZIP 或角色 BIN，拖入窗口。保留原始 ZIP，所有测试、修改和回导都用副本。工具在本机启动编辑窗口，游戏数据随程序提供，无需安装开发环境。使用 Edge 或 Chrome 可获得独立窗口，也可以用系统默认浏览器。
+
+确认右上方或侧栏当前的文件和角色。公共档不含可供换装的猎人，请切换到角色档。只想修改角色时可以直接打开 data001Slot.bin。要让工具保留原包中的所有其他目录和文件，建议打开整个 ZIP。
+
+二、让鹭鹰龙换上新骑装
+
+1. 打开「外观工坊」→「鹭鹰龙」→「骑装」，搜索「风鸣」。
+2. 点「解锁」，看清关联款式，再点「开启标记」。已经开启的款式不用重复操作。
+3. 想让角色进游戏时就穿着这套，再点一次「换上」。两项操作都能单独撤销。
+4. 点「导出 ZIP」或按 Ctrl + S，把副本保存到新位置。首次建议只变动一个条件，方便核对。
+5. 进入游戏，先看骑装列表。把它换成原来的骑装，然后重新选择、保存、退出、读档再看。这个步骤能区分暂时穿上和下次仍能选择。
+
+「解锁」开启本地存档里的条件记录。「换上」只改当前穿戴。游戏可能按任务和对话进度重新计算条件，或者要求识别相应追加内容。程序不改任务完成记录、对话历史或账号授权。只要写入位置无法核实，界面就不提供解锁按钮。
+
+可直接写入本地解锁条件的骑装共 3 款。
+  风鸣骑装                任务「历战沙海龙」。已收录外观里仅关联这一款。
+  古文明骑装              任务「行之所往」。会同时关联 7 款希望领巾 G。
+  心心念念陆行鸟骑装      任务「来自行星的侵略者」。同时关联轻盈迷你欧米茄。
+
+骑装列表共 19 款。「可解锁」只筛出当前尚未开启且有明确条件的款式。「解锁筛选项」会按当前筛选和搜索处理，确认框会列出已知的连带奖励。多件外观如果共用一个条件，就无法靠改这个条件只打开其中一件。「仅换装」「独立持有记录」「追加内容」各有不同约束，请按界面状态选择。
+
+三、配饰、随从和其他人物
+
+鹭鹰龙和猎人
+挂饰有 168 款，另有「不佩戴」。鹭鹰龙、猎人的主武器和副武器可以分别选择。34 款挂饰已映射本地条件。鹭鹰龙的「配色」可单独套用某套骑装的配色，保留当前骑装与挂饰。改色只改色相、饱和度、明度，保留第四分量。色块为近似预览。
+猎人可以调整发型、眉形、胡须、三层彩绘、发色与双眼颜色。选择同步可同时修改双眼。样式按清单排列，原存档彩绘强度为零时可能看不见。猎人装备幻化另在「猎人外观装备」。
+
+随从猫
+头部 70 款、身体 71 款、武器 54 款，另有沿用实际装备外观的选项。53 款普通武器外观可改本地记录。头部与身体可换上，永久解锁记录尚未确认。毛发与彩绘可调花纹、尾巴、耳毛、面部毛发、长毛和两层彩绘。配色可调四个毛色区域和双眼。要切换实际穿戴的已有装备，去「随从与护石」。
+
+阿尔玛、艾瑞克和杰玛
+在「同行角色」选择人物。最直接的方式是点「读取参考存档」，选择另一份可读的 BIN 或 ZIP 和角色，再点「复制整套造型」。只复制选中人物的造型参数，阿尔玛的眼镜会一起复制。参考档保持只读。
+要单换服装，先核对当前存档中实际穿着的款式。只有非默认服装能唯一对应参数时，才支持单档核对。无法唯一确定时，用同一人物仅更换目标款式前后的两份游戏存档做对照。阿尔玛的眼镜需要两份档都在游戏内开启「更换眼镜」并佩戴不同眼镜。无法确定时工具会停止写入。
+合计有 9 套同行角色服装、8 款阿尔玛眼镜关联本地条件。附加内容还需由游戏识别。
+
+四、道具箱和其他页面
+
+搜索「波衣龙」，点目标行右侧的「99」即可设为 99。也可以直接改数量，回车或移开焦点提交。勾选多行后用「至少补至」「统一设为」或「每种增加」。表头全选作用于全部筛选结果，包含屏幕外的项目。
+选择怪物后，「补齐素材」按设定数量补齐已确认的专属素材。点「补充常用品」可补齐 20 种常用物品。已有数量较多的会保留。「未拥有」可筛出还没有的东西。
+角色道具箱为 900 格。新增道具使用空格，同时登记发现记录。空位不足或数量超限时取消整批操作。工具允许的道具数量为 1 至 9999，箱内装饰品为 1 至 999。已镶嵌的装饰品保持原样。未知记录保持原值。
+
+「角色信息」可改猎人、随从、鹭鹰龙和噗吱猪名称，以及金钱、公会点数、猎人点数、随从等级等已识别字段。HR 仍受剧情上限约束。调整随从等级不会重算当前经验。
+「武器与防具」可按类别和衍生怪物筛选。只有当前角色有已验证的同类普通装备模板和空格时才提供对应添加能力。已穿戴、强化、镶珠和特殊装备保留限制。
+另有「装饰品」「随从与护石」「狩猎记录」「猎人称号」和「高级编辑」。高级编辑按层查看原始树，仅部分已知值可写，建议优先用专用页面。
+
+Ctrl + O 打开    Ctrl + K 或 / 搜索    Ctrl + S 导出副本
+Ctrl + Z 撤销    Ctrl + Y 重做          Tab 切换控件    Enter 确认
+「修改记录」只在本次会话中保留。换档或退出前请导出需要保留的版本。
+
+五、导出、复核与回导
+
+程序会先重读输出并核对版本、头部参数及解压数据，校验失败会停止导出。ZIP 保留原有目录和未改文件。若管理器要求目录，请将导出的 ZIP 解压到新文件夹，保留 chives.json、sce_sys 和原始层级。单独导出的 BIN 可能带后缀，放入完整备份副本相应位置时恢复原文件名。不要拿另一个角色目录的文件覆盖。出错时恢复未修改的完整原档。
+
+同一版本源码 tools 目录内的「存档复核.html」是独立的只读辅助工具。在新版 Edge 或 Chrome 中打开，文件只在本机内存处理。它不改存档、不启动主程序，也不自动下载任何模块。使用时请打开解压后的文件。
+  ① 先放修改前的 ZIP，再放导出的 ZIP。若文件同名，编号依照添加顺序。可切换「对照原档」。
+  ② 看角色、穿戴、配色、标记和库存变化。同长度时列出解压数据的字节差和比特差。
+  ③ 回导 PS5 并在游戏内另存后，再导出一份 Garlic 解密档。把步骤①中工具导出的副本设为对照，加入游戏另存的文件。出现「已关闭」说明对应标记发生了回退。游戏正常存盘也会改变时间、进度等其他数据，不能单凭字节差判断损坏。
+  ④ 对照按同路径或唯一同类型文件、角色槽位进行。请自行确保是同一角色。颜色显示保留至多三位小数。同行角色仅提示造型参数组是否改变。只检查已知字段，不能确认游戏内授权或可用性。
+
+该辅助页只面向已验证结构的 PS5 解密 BIN 和标准 ZIP。每次最多 16 份，单文件不超过 256 MiB。普通玩家不需要选择原版解析器。开发者可选用固定版本的原项目 WebAssembly 模块额外复读，页面会校验 Git 对象摘要。该可选模块没有打入发行包。
+主程序也保留 PC 读写入口，检测到对应 PC 档时需要原账户 SteamID64，不提供跨平台转换。辅助页不处理 PC 存档。遇到不支持的版本请保留原件，不要手工改版本号。
+
+六、程序验证记录
+
+Windows 版沿用 1.1 已构建的可执行文件。仓库包含独立复核页和测试脚本。玩家存档、测试输出及原项目 WASM 不随版本分发。
+
+已在 PPSA07862 解密 ZIP 副本上完成的 1.1 验证
+  • 未改动导出和撤销后导出都与原 ZIP 逐字节一致。独立 ZIP 工具再次检查了原始副本，未发现压缩错误。
+  • 单独开启古文明骑装关联条件时，解压数据只改 1 个比特，共列出 8 款关联外观。
+  • 36 组剧情与对话条件关联 54 款外观。批量开启时核对了目标位以外的字节。随从普通武器标记另计。
+  • 21 处穿戴或造型和 16 处颜色修改后，复读与预期一致，颜色第四分量和其他数据字节保持原值。
+  • Windows 程序本机服务测试覆盖单素材修改、ZIP 其他文件完整性、CRC、撤销、重新打开、参考档读取、过期请求与错误组合拒绝、3 款骑装条件、猎人和随从换装与双眼同步。
+  • 同行角色的单档识别、双档核对、拒绝多处差异和整套复制使用合成数据验证。尚未拿到只换一项同行人物服饰前后的真实配对档。
+  • 外观工坊前端在模拟页面环境检查了 16 个分区、搜索、筛选、关联款式、批量请求和颜色转换。
+
+本次新增的离线复核页
+  • 隔离 V8 测试通过 19 项数据检查和 8 项界面逻辑检查，详见源码 tools/review-test-results.txt。覆盖 3 角色槽、每槽 900 格、公共档、ZIP 对 BIN、条件回退、21 处造型、16 处配色、同行造型差异、同名文件、损坏和版本拒绝等。
+  • 早期隔离测试使用合成数据和简化流适配器，发布前另用 Node.js 24.24.0 原生解压重跑两个脚本，19 + 8 项通过。界面测试使用模拟元素，未在真实浏览器复跑本地文件端到端流程，也未验证可选 WASM 路径。
+
+未完成的验证
+  • 首轮 TestWardrobeCatalog 将 54 误写为 58，已更正测试预期并独立核对资源。更正后未重跑全套 Go 测试，1.1 新外观导出样本也未能用原项目 Rust 解析器再次复验。
+  • 尚未在 PS5 回导、读档、保存和重新选择外观，也没有用真实 Steam 存档验证本次新增功能。不能据此认定永久解锁或实机兼容。
+
+Windows x64 程序大小为 7,665,152 字节。构建时记录的 SHA-256 为
+CF2220B74820D7B858367F0C579017C9B29901177D362D48B9D2A1CCE93B7D83
+
+七、源码和许可
+
+在 https://github.com/para-ergon/WildsToolbox/releases/tag/v1.1.0 找到 Source code (zip)。解压后进入含 go.mod 的根目录，按 build.ps1 构建。普通用户无需编译源码。
+
+开发复验
+  在源码根目录用 Go 运行 go test -count=1 ./...。如需自己的 Garlic ZIP 覆盖，环境变量 WILDS_SAMPLE 指向私人副本。可选 WILDS_PRIVATE_TEST_OUT 指向已有且不在发行目录内的私人测试目录。该目录应为空，以免与导出样本重名。
+  tools/smoke.py 测试 --serve 模式下的本机服务。只在专用测试会话使用，传入服务地址与测试 ZIP 路径。
+  使用支持原生 deflate-raw 的 Node.js（建议 22 或更高）运行 node tools/check-review.cjs 和 node tools/check-review-ui.cjs。脚本用内存生成的数据，不要求提供私人存档。原版解析器复验见 tools/original.cjs。所需模块来自下列固定提交，不随包再发行。
+  https://github.com/kvasszn/ree-save-editor/tree/d1b55fea1bc27ec499f8fd402be64cd4ffea3de3
+  ree-save-editor-65a39210447de6ce_bg.wasm
+  Git blob SHA-1  f0a7416c3d442403d20d88ac321e83666ab64ea2
+
+程序基于 kvasszn/ree-save-editor，沿用 GNU GPL 第 3 版。完整许可、版权声明和第三方授权随源码提供，见 LICENSE、NOTICE.txt、Go-LICENSE.txt、internal/city 和 MHWS-in-json-LICENSE.txt。
+https://github.com/kvasszn/ree-save-editor/tree/3de477f22352fcdd2a88751e794844947f3ebae9
+
+新增外观数据使用 MHWS-in-json 的固定版本，结合上游枚举及简体中文消息生成。可用 tools/wardrobe.py 依次传入上游 assets/mhwilds 目录和 MHWS-in-json/natives/STM/GameDesign 目录重建外观数据。
+https://github.com/dzxrly/MHWS-in-json/tree/466ace4d8f2f422ee163dd5f14e4f0721bd2cd0c
+
+本工具是非官方项目。游戏名称、内容和相关资源的权利归各自权利人所有。
+
+MIT License
+
+Copyright (c) 2025 Egg Targaryen 
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

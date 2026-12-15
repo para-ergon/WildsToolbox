@@ -1,0 +1,29 @@
+# 个人存档、测试输出和本地配置
+*.bin
+!/testdata/empty_user_save.bin
+*.sav
+*.zip
+*.bak
+*.log
+*.dmp
+chives.json
+sce_sys/
+private-output/
+.env*
+*.key
+*.pem
+
+# 编译与工具
+*.exe
+*.wasm
+*.pdb
+/out/
+/dist/
+/release*/
+/tmp/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
