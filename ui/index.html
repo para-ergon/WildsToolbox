@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>荒野工具箱 · Wilds Toolbox</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script><script defer src="closet.js"></script></head>
+<body><input type="file" accept=".bin,.zip" id="file" hidden><input type="file" id="reference" accept=".bin,.zip" hidden>
+<aside><div class="brand"><img src="mark.svg" alt=""><div>荒野工具箱<small>WILDS TOOLBOX</small></div></div>
+<div id="persona"></div><nav id="nav"></nav><footer><div id="status"></div><div id="support"></div></footer></aside>
+<main><header><div id="heading"></div><div id="top"></div></header><section id="page"></section></main>
+<div id="drag" hidden>松开以打开存档副本</div>
+<div id="busy" hidden><div><div class="loader"></div><span id="busyText" role="status"></span></div></div>
+<div id="notice" role="status" hidden></div>
+<dialog id="modal"><form method="dialog" id="form"><h2 id="mt"></h2><div id="mc"></div><div id="actions"></div></form></dialog>
+</body></html>
